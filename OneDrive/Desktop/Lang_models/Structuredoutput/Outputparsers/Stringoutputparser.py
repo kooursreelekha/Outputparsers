@@ -21,7 +21,7 @@ template1=PromptTemplate(
 )
 
 template2=PromptTemplate(
-    template="Write a 5 line summary on  {text}",
+    template="Write a 5 pointer summary on  {text}",
     input_variables=['text']
 )
 
